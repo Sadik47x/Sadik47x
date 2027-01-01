@@ -61,7 +61,7 @@ Previously completed a Web Development internship at `VaultofCodes` and the `Tat
     </td>
     <td width="54%" valign="top" align="center">
       <a href="https://github.com/Sadik47x/Songly">
-        <img src="./assets/featured-repo.svg" width="100%" alt="Featured Repository: Songly" />
+        <img src="./assets/spotlight-repo.svg" width="100%" alt="Featured Repository: Songly" />
       </a>
       <br /><br />
       <img src="./assets/streak-stats.svg" width="100%" alt="Sadik47x GitHub Streak Stats" />

@@ -402,7 +402,7 @@ async function main() {
     renderContributionsGraph(days)
   );
 
-  fs.writeFileSync(path.join(ASSETS_DIR, 'featured-repo.svg'), renderFeaturedRepoCard(spotlight));
+  fs.writeFileSync(path.join(ASSETS_DIR, 'spotlight-repo.svg'), renderFeaturedRepoCard(spotlight));
 
   fs.writeFileSync(
     path.join(ASSETS_DIR, 'streak-stats.svg'),
