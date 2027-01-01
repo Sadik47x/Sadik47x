@@ -20,7 +20,7 @@ Previously completed a Web Development internship at `VaultofCodes` and the `Tat
 
 <div align="center">
   <p><sub><b>You can Click here</b></sub></p>
-  <a href="https://portfolio-phi-plum-cjw2ms0rmy.vercel.app">
+  <a href="https://sadik-protfolio.vercel.app/">
     <img src="https://img.shields.io/badge/PORTFOLIO-DC2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/sadik-mondal">
