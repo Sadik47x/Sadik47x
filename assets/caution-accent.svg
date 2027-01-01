@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="86" viewBox="0 0 136 86">
+  <g transform="rotate(-14 68 43)">
+    <polygon points="14,22 122,16 114,68 20,72" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="2.5"/>
+    <polygon points="22,28 112,24 106,60 26,64" fill="#DC2626"/>
+    <text x="68" y="49" text-anchor="middle" fill="#FFFFFF" font-family="Consolas, 'JetBrains Mono', monospace" font-size="18" font-weight="900">&lt;/&gt;</text>
+  </g>
+</svg>

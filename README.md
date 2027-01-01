@@ -1,58 +1,113 @@
-# Sadik Mondal
+<div align="center">
+  <img src="./assets/hero-banner.svg" width="100%" alt="Sadik Mondal - Software Developer Banner" />
+  <br /><br />
+  <img src="./assets/stats-bar.svg" width="84%" alt="GitHub Stats Summary" />
+</div>
 
-B.Tech CSE '28 at Aliah University, Kolkata. Building full-stack web systems, native Android apps, and developer tools.
+<br />
 
-[Portfolio](https://portfolio-phi-plum-cjw2ms0rmy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/sadik-mondal) · [LeetCode](https://leetcode.com/u/Sadik47x) · [sadikmondal789@gmail.com](mailto:sadikmondal789@gmail.com)
+<img align="left" width="275" src="./assets/coder-emblem.svg" alt="Coder at Laptop Emblem" />
 
----
+<h3 align="right">Who Am I?</h3>
 
-### Selected Projects
+I'm **Sadik Mondal**, a 3rd-year B.Tech `Computer Science & Engineering` student at `Aliah University, Kolkata` (`2024 - 2028`), focused on building full-stack web systems, native Android apps, and developer utilities that solve real workflow bottlenecks.
 
-| Project | Summary | Stack |
-| --- | --- | --- |
-| **[DevPulse](https://github.com/Sadik47x/devpulse)** | Self-hosted API uptime, p50/p95/p99 latency monitor, incident state machine, and webhook alerts with live SSE updates | TypeScript, React, Express, SQLite |
-| **[RailVista](https://github.com/Sadik47x/railvista)** ([Live](https://railvista-self.vercel.app)) | Railway booking engine with visual coach maps, concurrency-safe PostgreSQL seat reservations, and Supabase RLS | Next.js, TypeScript, PostgreSQL |
-| **[PCxMobile](https://github.com/Sadik47x/PCxMobile)** | Offline Wi-Fi PC-to-mobile file transfer bridge with QR pairing, buffered pipelines, and 4 MB resumable chunk uploads | Node.js, WebSockets, Electron |
-| **[Songly](https://github.com/Sadik47x/Songly)** ([APK](https://github.com/Sadik47x/Songly/releases/latest)) | Native Android music player with dual-deck crossmix, 10-band EQ, synced lyrics, and shared listening sessions | Kotlin, Jetpack Compose, Media3 |
-| **[BeatMess](https://github.com/Sadik47x/beatmess-player)** | Web music streaming player with a custom auto-refill recommendation queue and PWA support | React, TypeScript, Node.js |
-| **[DSA-Mastery](https://github.com/Sadik47x/DSA-Mastery)** | Structured interview prep repository covering 14 core data structure and algorithm patterns | Java |
+Over time, I've shipped projects across `TypeScript`, `React / Next.js`, `Node.js / Express`, `PostgreSQL / SQLite`, and `Kotlin (Jetpack Compose)`, backed by problem-solving fundamentals in `Java` and `C++`.
 
----
+Previously completed a Web Development internship at `VaultofCodes` and the `Tata Cybersecurity Analyst` job simulation via Forage. Right now, I'm building backend engineering tools and practical `AI / LLM` systems while targeting 2027 Software Engineering internships.
 
-### Technical Stack
+<br clear="left" />
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![C++](https://img.shields.io/badge/C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C)
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB)
-![Kotlin](https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF)
+<div align="center">
+  <p><sub><b>You can Click here</b></sub></p>
+  <a href="https://portfolio-phi-plum-cjw2ms0rmy.vercel.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-DC2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sadik-mondal">
+    <img src="https://img.shields.io/badge/LINKEDIN-DC2626?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Sadik47x">
+    <img src="https://img.shields.io/badge/LEETCODE-DC2626?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="mailto:sadikmondal789@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</div>
 
-**Frontend & Mobile**  
-![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161b22?style=flat-square&logo=jetpackcompose&logoColor=4285F4)
+<br />
 
-**Backend & Data**  
-![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=0F80CC)
-![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3ECF8E)
-![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248)
+<img align="right" width="136" src="./assets/caution-accent.svg" alt="Code Accent" />
 
-**Tooling**  
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-161b22?style=flat-square&logo=postman&logoColor=FF6C37)
+> [!CAUTION]
+> **Code is never finished, it only gets better.**  
+> Everything here is built through debugging real edge cases, system design practice, and consistent daily shipping.
 
----
+<br clear="right" />
 
-### Experience & Focus
+<div align="center">
+  <img src="./assets/header-contributions.svg" width="276" alt="My Contributions" />
+  <br /><br />
+  <img src="./assets/contributions-graph.svg" width="100%" alt="Sadik47x Contribution Activity Graph" />
+</div>
 
-- **Web Development Intern, VaultofCodes** (Aug 2025): Built responsive frontend modules, database schema updates, and REST API routes.
-- **Cybersecurity Analyst Job Simulation, Tata via Forage** (Jul 2025): Worked on IAM fundamentals and vulnerability assessment exercises.
-- **Currently:** Building backend developer utilities and practical AI/LLM tools; open to Software Engineering internships.
+<br />
+
+<table>
+  <tr>
+    <td width="46%" valign="top" align="center">
+      <img src="./assets/header-tech-stack.svg" width="248" alt="My Tech Stack" />
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=ts,js,java,cpp,py,kotlin,react,nextjs,tailwind,nodejs,express,postgres,sqlite,supabase,mongodb,git,docker,vercel,postman,vscode&perline=5&theme=dark" alt="My Tech Stack Icons" />
+    </td>
+    <td width="54%" valign="top" align="center">
+      <a href="https://github.com/Sadik47x/devpulse">
+        <img src="./assets/featured-repo.svg" width="100%" alt="Featured Repository: DevPulse" />
+      </a>
+      <br /><br />
+      <img src="./assets/streak-stats.svg" width="100%" alt="Sadik47x GitHub Streak Stats" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<div align="center">
+  <img src="./assets/header-projects.svg" width="268" alt="Selected Projects" />
+</div>
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Sadik47x/devpulse">
+        <img src="./assets/card-devpulse.svg" width="100%" alt="DevPulse" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Sadik47x/railvista">
+        <img src="./assets/card-railvista.svg" width="100%" alt="RailVista" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Sadik47x/PCxMobile">
+        <img src="./assets/card-pcxmobile.svg" width="100%" alt="PCxMobile" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Sadik47x/Songly">
+        <img src="./assets/card-songly.svg" width="100%" alt="Songly" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <sub>
+    Also explore <a href="https://github.com/Sadik47x/DSA-Mastery"><b>DSA-Mastery</b></a> (Java, 14 interview patterns) ·
+    <a href="https://github.com/Sadik47x/beatmess-player"><b>BeatMess</b></a> (React + Node music recommendation player) ·
+    <a href="https://railvista-self.vercel.app"><b>RailVista Live</b></a>
+  </sub>
+</div>

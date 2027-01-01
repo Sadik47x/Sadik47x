@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="42" viewBox="0 0 820 42">
+
+      <g>
+        <rect x="101.5" y="4" width="195" height="34" rx="4" fill="#111116" stroke="#27272A" stroke-width="1"/>
+        <path d="M 105.5 4 H 233.5 L 225.5 38 H 105.5 Q 101.5 38 101.5 34 V 8 Q 101.5 4 105.5 4 Z" fill="#DC2626"/>
+        <text x="165.5" y="25" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">REPOSITORIES</text>
+        <text x="265" y="26" text-anchor="middle" fill="#F4F4F5" font-family="Consolas, 'JetBrains Mono', monospace" font-size="13.5" font-weight="700">15</text>
+      </g>
+
+      <g>
+        <rect x="312.5" y="4" width="195" height="34" rx="4" fill="#111116" stroke="#27272A" stroke-width="1"/>
+        <path d="M 316.5 4 H 444.5 L 436.5 38 H 316.5 Q 312.5 38 312.5 34 V 8 Q 312.5 4 316.5 4 Z" fill="#DC2626"/>
+        <text x="376.5" y="25" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">1Y COMMITS</text>
+        <text x="476" y="26" text-anchor="middle" fill="#F4F4F5" font-family="Consolas, 'JetBrains Mono', monospace" font-size="13.5" font-weight="700">113</text>
+      </g>
+
+      <g>
+        <rect x="523.5" y="4" width="195" height="34" rx="4" fill="#111116" stroke="#27272A" stroke-width="1"/>
+        <path d="M 527.5 4 H 655.5 L 647.5 38 H 527.5 Q 523.5 38 523.5 34 V 8 Q 523.5 4 527.5 4 Z" fill="#DC2626"/>
+        <text x="587.5" y="25" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="0.8">BEST STREAK</text>
+        <text x="687" y="26" text-anchor="middle" fill="#F4F4F5" font-family="Consolas, 'JetBrains Mono', monospace" font-size="13.5" font-weight="700">3d</text>
+      </g>
+</svg>

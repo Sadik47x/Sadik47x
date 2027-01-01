@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="56" viewBox="0 0 248 56">
+  <polygon points="18,14 234,8 220,48 8,52" fill="#0B0B0F" stroke="#FFFFFF" stroke-width="2.5"/>
+  <polygon points="10,4 109.12,2 99.2,18 6,19" fill="#DC2626"/>
+  <text x="16" y="14" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="8.5" font-weight="800" letter-spacing="1.1">SADIK47X</text>
+  <polygon points="212,26 244,18 232,44" fill="#FFFFFF"/>
+  <text x="120" y="37" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="900" letter-spacing="0.4">My Tech Stack</text>
+</svg>

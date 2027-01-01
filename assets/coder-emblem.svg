@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="340" viewBox="0 0 340 340">
+  <defs>
+    <linearGradient id="emblemGlow" x1="0" y1="1" x2="0.3" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#EF4444" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="emblemDots" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <circle cx="3" cy="3" r="1.8" fill="#7F1D1D" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Crimson burst star + tilted diamond frame -->
+  <polygon points="170,14 212,72 288,52 248,118 320,164 250,204 282,276 208,248 168,318 134,248 58,282 86,204 16,166 86,120 50,52 128,74" fill="#DC2626"/>
+  <polygon points="170,14 212,72 288,52 248,118 320,164 250,204 282,276 208,248 168,318 134,248 58,282 86,204 16,166 86,120 50,52 128,74" fill="url(#emblemDots)"/>
+  <polygon points="170,38 294,164 170,294 46,164" fill="#09090B" stroke="#FFFFFF" stroke-width="4"/>
+
+  <polygon points="108,224 232,224 260,72 80,72" fill="url(#emblemGlow)"/>
+
+  <!-- Suited Developer Silhouette -->
+  <path d="M 86,258 L 106,164 Q 116,138 148,136 L 170,182 L 192,136 Q 224,138 234,164 L 254,258 Z" fill="#18181B" stroke="#FFFFFF" stroke-width="3"/>
+  <polygon points="148,136 192,136 170,192" fill="#FFFFFF"/>
+  <polygon points="164,142 176,142 179,184 170,198 161,184" fill="#E60012"/>
+  <polygon points="130,138 148,136 168,192 138,180" fill="#09090B" stroke="#FFFFFF" stroke-width="2"/>
+  <polygon points="210,138 192,136 172,192 202,180" fill="#09090B" stroke="#FFFFFF" stroke-width="2"/>
+
+  <!-- Head & Jawline Shading -->
+  <polygon points="155,114 185,114 189,144 151,144" fill="#E4E4E7"/>
+  <path d="M 170,48 C 148,48 134,64 134,86 C 134,106 148,123 170,127 C 192,123 206,106 206,86 C 206,64 192,48 170,48 Z" fill="#FAFAFA" stroke="#09090B" stroke-width="2"/>
+  <path d="M 139,102 Q 170,123 201,102 Q 188,124 170,127 Q 150,124 139,102 Z" fill="#D4D4D8"/>
+
+  <!-- Layered Stylized Hair -->
+  <path d="M 129,88 C 126,54 146,32 174,32 C 200,32 216,50 212,88 L 204,76 L 196,58 L 184,72 L 170,48 L 156,70 L 144,58 L 136,80 Z" fill="#09090B"/>
+  <path d="M 142,54 Q 168,36 196,48" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Rectangular Glasses with Crimson Glare -->
+  <rect x="140" y="79" width="26" height="13" rx="2" fill="#09090B" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="174" y="79" width="26" height="13" rx="2" fill="#09090B" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="166" y1="84.5" x2="174" y2="84.5" stroke="#FFFFFF" stroke-width="2.2"/>
+  <polygon points="143,82 155,82 148,90 143,90" fill="#EF4444"/>
+  <polygon points="177,82 189,82 182,90 177,90" fill="#EF4444"/>
+
+  <!-- Open Laptop -->
+  <polygon points="86,192 254,192 242,268 98,268" fill="#09090B" stroke="#FFFFFF" stroke-width="3"/>
+  <polygon points="94,200 246,200 236,260 104,260" fill="#14141A"/>
+  <text x="170" y="238" text-anchor="middle" fill="#EF4444" font-family="Consolas, 'JetBrains Mono', monospace" font-size="26" font-weight="900">&lt;/&gt;</text>
+  <polygon points="74,268 266,268 280,282 60,282" fill="#F4F4F5" stroke="#09090B" stroke-width="2.5"/>
+  <circle cx="170" cy="275" r="3" fill="#DC2626"/>
+</svg>
