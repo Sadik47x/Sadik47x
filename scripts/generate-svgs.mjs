@@ -279,11 +279,12 @@ function renderFeaturedRepoCard(repo) {
   const W = 415;
   const H = 142;
   const descLines = wrapText(
-    repo.description || 'Self-hosted API uptime, p50/p95/p99 latency monitor, and webhook alerts.',
+    repo.description ||
+      'Native Android music player with dual-deck crossmix, 10-band EQ, and synced lyrics.',
     48,
     2
   );
-  const langName = repo.primaryLanguage?.name || 'TypeScript';
+  const langName = repo.primaryLanguage?.name || 'Kotlin';
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="8" fill="#DC2626" stroke="#EF4444" stroke-width="1.5"/>
@@ -376,12 +377,15 @@ async function main() {
   const streak = computeStreaks(days);
 
   const reposByName = new Map(user.repositories.nodes.map((r) => [r.name, r]));
-  const spotlight = reposByName.get('devpulse') || {
-    name: 'devpulse',
-    description: 'Self-hosted API uptime, latency percentile, and webhook alert monitor',
-    stargazerCount: 0,
-    forkCount: 0,
-    primaryLanguage: { name: 'TypeScript', color: '#3178C6' },
+  const spotlightRaw = reposByName.get('Songly');
+  const spotlight = {
+    name: spotlightRaw?.name || 'Songly',
+    description:
+      spotlightRaw?.description ||
+      'Native Android music player with dual-deck crossmix, 10-band EQ, and synced lyrics.',
+    stargazerCount: spotlightRaw?.stargazerCount ?? 0,
+    forkCount: spotlightRaw?.forkCount ?? 0,
+    primaryLanguage: spotlightRaw?.primaryLanguage || { name: 'Kotlin', color: '#7F52FF' },
   };
 
   fs.writeFileSync(

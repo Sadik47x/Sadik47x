@@ -8,7 +8,7 @@
 
 <img align="left" width="275" src="./assets/coder-emblem.svg" alt="Coder at Laptop Emblem" />
 
-<h3 align="right">Who Am I?</h3>
+<h3 align="center">Who Am I?</h3>
 
 I'm **Sadik Mondal**, a 3rd-year B.Tech `Computer Science & Engineering` student at `Aliah University, Kolkata` (`2024 - 2028`), focused on building full-stack web systems, native Android apps, and developer utilities that solve real workflow bottlenecks.
 
@@ -60,8 +60,8 @@ Previously completed a Web Development internship at `VaultofCodes` and the `Tat
       <img src="https://skillicons.dev/icons?i=ts,js,java,cpp,py,kotlin,react,nextjs,tailwind,nodejs,express,postgres,sqlite,supabase,mongodb,git,docker,vercel,postman,vscode&perline=5&theme=dark" alt="My Tech Stack Icons" />
     </td>
     <td width="54%" valign="top" align="center">
-      <a href="https://github.com/Sadik47x/devpulse">
-        <img src="./assets/featured-repo.svg" width="100%" alt="Featured Repository: DevPulse" />
+      <a href="https://github.com/Sadik47x/Songly">
+        <img src="./assets/featured-repo.svg" width="100%" alt="Featured Repository: Songly" />
       </a>
       <br /><br />
       <img src="./assets/streak-stats.svg" width="100%" alt="Sadik47x GitHub Streak Stats" />
